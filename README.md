@@ -11,11 +11,11 @@
 <br />
 
 <p align="center">
-<a href="https://github.com/Mr17MG/Memorito">
-  <img align="" src="https://github-readme-stats.vercel.app/api/pin/?username=Mr17MG&repo=Memorito&theme=radical" />
+<a href="https://github.com/nikgolkar/Memorito">
+  <img align="" src="https://github-readme-stats.vercel.app/api/pin/?username=nikgolkar&repo=Memorito&theme=radical" />
 </a>
-<a href="https://github.com/Mr17MG/Memorito-API">
-  <img align="" src="https://github-readme-stats.vercel.app/api/pin/?username=Mr17MG&repo=Memorito-API&theme=radical" />
+<a href="https://github.com/nikgolkar/Memorito-API">
+  <img align="" src="https://github-readme-stats.vercel.app/api/pin/?username=nikgolkar&repo=Memorito-API&theme=radical" />
 </a>
 </p>
 
@@ -61,12 +61,12 @@
 
 <br />
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Mr17MG&theme=radical&show_icons=true" width="410"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mr17MG&layout=compact&theme=radical" width="410" />
+<img src="https://github-readme-stats.vercel.app/api?username=nikgolkar&theme=radical&show_icons=true" width="410"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikgolkar&layout=compact&theme=radical" width="410" />
 </p>
 
 <!--
-**Mr17MG/Mr17MG** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**nikgolkar/nikgolkar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
