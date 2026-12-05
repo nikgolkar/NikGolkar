@@ -1,81 +1,54 @@
-<p>
-  <h1 align="center"><b>Hello World!, I'm Nik</h1>
+<h1 align="center">Hi, I'm Nik</h1>
+
+<p align="center">
+  <b>Software Engineer</b> — Qt/QML and Modern C++ for cross-platform and embedded applications.
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/nik-golkar"><img src="https://img.shields.io/badge/linkedin-1e90ff?style=for-the-badge&logo=linkedin&logoColor=white alt="Linkedin" /></a>
+  <a href="https://www.linkedin.com/in/nik-golkar">
+    <img src="https://img.shields.io/badge/LinkedIn-1e90ff?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:NikGolkar@gmail.com">
+    <img src="https://img.shields.io/badge/Email-555555?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </p>
 
-<p align="center"> <b>Software Engineer specializing in Qt/QML development and C++ programming, with a strong interest in DevOps and workflow automation</b></p>
-<h2 align="center">My favorite projects</h2>
-<br />
+<h2 align="center">Tech Stack</h2>
 
-<p align="center">
-<a href="https://github.com/nikgolkar/Memorito">
-  <img align="" src="https://github-readme-stats.vercel.app/api/pin/?username=nikgolkar&repo=Memorito&theme=radical" />
-</a>
-<a href="https://github.com/nikgolkar/Memorito-API">
-  <img align="" src="https://github-readme-stats.vercel.app/api/pin/?username=nikgolkar&repo=Memorito-API&theme=radical" />
-</a>
-</p>
-
-<br />
-
-<!-- <h2 align="center">About me</h2>
-<br /> -->
-<p></p>
-<br/>
-<p>
-<h2 align="center"> Languages and Tools</h3>
-</p>
-<br />
-<p align="center">
-<a href="https://www.Qt.io" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/qt/qt-original.svg" alt="Qt" width="40" height="40"/> </a>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="CPlusPlus" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="css3" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="Javascript" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="40"/>
-<br/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gitlab/gitlab-original.svg" alt="Gitlab" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="Github" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jenkins/jenkins-original.svg" alt="Jenkins" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apache/apache-original.svg" alt="Apache" width="40" height="40"/>
-<br/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/slack/slack-original.svg" alt="Slack" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jira/jira-original.svg" alt="Jira" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bitbucket/bitbucket-original.svg" alt="Bitbucket" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/trello/trello-plain.svg" alt="Trello" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/confluence/confluence-original.svg" alt="Confluence" width="40" height="40"/>
-
-</p>
-<br />
-<p align="center">
-</p>
-<br />
-
----
-
-<br />
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=nikgolkar&theme=radical&show_icons=true" width="410"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikgolkar&layout=compact&theme=radical" width="410" />
-</p>
-
-<!--
-**nikgolkar/nikgolkar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<table align="center">
+  <tr>
+    <th align="right"><sub>Languages</sub></th>
+    <td align="center"><img src="https://cdn.simpleicons.org/cplusplus/00599C" width="40" height="40" alt="C++" /><br /><sub>C++</sub></td>
+    <td align="center"><img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="40" height="40" alt="JavaScript" /><br /><sub>JavaScript</sub></td>
+    <td align="center"><img src="https://cdn.simpleicons.org/php/777BB4" width="40" height="40" alt="PHP" /><br /><sub>PHP</sub></td>
+    <td align="center"><img src="https://cdn.simpleicons.org/python/3776AB" width="40" height="40" alt="Python" /><br /><sub>Python</sub></td>
+  </tr>
+  <tr>
+    <th align="right"><sub>Frameworks &amp; Design</sub></th>
+    <td align="center"><img src="https://cdn.simpleicons.org/qt/41CD52" width="40" height="40" alt="Qt" /><br /><sub>Qt</sub></td>
+    <td align="center"><img src="https://cdn.simpleicons.org/figma/F24E1E" width="40" height="40" alt="Figma" /><br /><sub>Figma</sub></td>
+  </tr>
+  <tr>
+    <th align="right"><sub>Build &amp; CI/CD</sub></th>
+    <td align="center"><img src="https://cdn.simpleicons.org/git/F05032" width="40" height="40" alt="Git" /><br /><sub>Git</sub></td>
+    <td align="center"><img src="https://cdn.simpleicons.org/cmake/064F8C" width="40" height="40" alt="CMake" /><br /><sub>CMake</sub></td>
+    <td align="center"><img src="https://cdn.simpleicons.org/docker/6172FF" width="40" height="40" alt="Docker" /><br /><sub>Docker</sub></td>
+    <td align="center"><img src="https://cdn.simpleicons.org/gitlab/FC6D26" width="40" height="40" alt="GitLab CI" /><br /><sub>GitLab CI</sub></td>
+    <td align="center"><img src="https://cdn.simpleicons.org/github/2088FF" width="40" height="40" alt="GitHub Actions" /><br /><sub>GitHub Actions</sub></td>
+    <td align="center"><img src="https://cdn.simpleicons.org/jenkins/D24935" width="40" height="40" alt="Jenkins" /><br /><sub>Jenkins</sub></td>
+  </tr>
+  <tr>
+    <th align="right"><sub>Databases</sub></th>
+    <td align="center"><img src="https://cdn.simpleicons.org/sqlite/003B57" width="40" height="40" alt="SQLite" /><br /><sub>SQLite</sub></td>
+    <td align="center"><img src="https://cdn.simpleicons.org/mysql/4479A1" width="40" height="40" alt="MySQL" /><br /><sub>MySQL</sub></td>
+    <td align="center"><img src="https://cdn.simpleicons.org/postgresql/4169E1" width="40" height="40" alt="PostgreSQL" /><br /><sub>PostgreSQL</sub></td>
+  </tr>
+  <tr>
+    <th align="right"><sub>Platforms</sub></th>
+    <td align="center"><img src="https://cdn.simpleicons.org/linux/FCC624" width="40" height="40" alt="Linux" /><br /><sub>Linux</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/windows11/windows11-original.svg" width="40" height="40" alt="Windows" /><br /><sub>Windows</sub></td>
+    <td align="center"><img src="https://cdn.simpleicons.org/android/3DDC84" width="40" height="40" alt="Android" /><br /><sub>Android</sub></td>
+    <td align="center"><img src="https://cdn.simpleicons.org/macos/6E6E6E" width="40" height="40" alt="macOS" /><br /><sub>macOS</sub></td>
+    <td align="center"><img src="https://cdn.simpleicons.org/ios/6E6E6E" width="40" height="40" alt="iOS" /><br /><sub>iOS</sub></td>
+  </tr>
+</table>
